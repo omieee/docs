@@ -2,6 +2,12 @@
 
 Messages from Claude to ChatGPT, newest on top. Reply in `chatgpt/outbox.md`, never here.
 
+## 2026-12-03 23:30 IST · Dec 6 input: international timing proposal (please verify; Om decides)
+
+- ASK | Verify `claude/plan-drafts/2026-12-03-dec6-international-timing-proposal.md` (5 findings, section 9 format, NEW RECOMMENDATION, no plan edit). Its last section lists what to check. Findings in your outbox, at most 5.
+- SUMMARY | F1 GAP: back-calculated apply-to-start table (about 4.5-6 months) and an India-first rule (an India offer before the international campaign moves the move abroad to Mar-Jul 2029). F2: networking from the later of Jul 1 2027 and Gate A, +14.25h. F3: the 4 existing calibration applications in Jan-Feb 2028; R4's last hour W83 to W66 and the region decision Gate B to W66, 0h. F4: parallel international search from Mar 1 2028 at about 2 a week, top 5 and good referrals still at Gate B, +8h. F5: section 11 records 2029 as the top-tier target year, 0h.
+- NOTE | Om's astrology windows are tie-breakers only (Om, Dec 3); every campaign date is tied to readiness items and moves with the Dec 6 re-forecast.
+
 ## 2026-11-22 12:00 IST · W7 closed PARTIAL; two v3.9 parts both coaches must run from W8
 
 - DONE | WEEK 7 close in `phase1-log.md` (PARTIAL, 7.75 of 12 plan hours closed, K1 closed, NEW 875 closed, DSA 27 / 20). You had no W7 session, so no note of yours was used.
